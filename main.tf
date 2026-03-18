@@ -1,0 +1,19 @@
+module "api-gateway" {
+  source  = "cloudposse/api-gateway/aws"
+  version = "0.9.0"
+  access_log_format        = var.access_log_format
+  data_trace_enabled       = var.data_trace_enabled
+  endpoint_type            = var.endpoint_type
+  iam_tags_enabled         = var.iam_tags_enabled
+  logging_level            = var.logging_level
+  metrics_enabled          = var.metrics_enabled
+  openapi_config           = var.openapi_config
+  permissions_boundary     = var.permissions_boundary
+  private_link_target_arns = var.private_link_target_arns
+  rest_api_policy          = var.rest_api_policy
+  stage_name               = var.stage_name
+  throttling_burst_limit   = var.throttling_burst_limit
+  throttling_rate_limit    = var.throttling_rate_limit
+  vpc_endpoints            = var.vpc_endpoints
+  xray_tracing_enabled     = var.xray_tracing_enabled
+}
